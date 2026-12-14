@@ -1,0 +1,4 @@
+# keep database login info out of GitHub
+config/database.properties
+*.log
+*.class
